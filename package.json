@@ -1,0 +1,27 @@
+{
+  "name": "convex-workos-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "bun@1.3.14",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo dev --continue",
+    "build": "turbo build",
+    "typecheck": "turbo typecheck",
+    "lint": "turbo lint",
+    "clean": "turbo clean && rm -rf node_modules bun.lock",
+    "dev:web": "bun --filter @repo/web dev",
+    "dev:admin": "bun --filter @repo/admin dev",
+    "dev:mobile": "bun --filter @repo/mobile start",
+    "dev:backend": "bun --filter @repo/backend dev"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "turbo": "^2.10.4",
+    "typescript": "^5.9.3"
+  }
+}

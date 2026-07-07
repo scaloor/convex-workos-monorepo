@@ -1,0 +1,25 @@
+{
+  "name": "@repo/backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "convex dev",
+    "codegen": "convex codegen",
+    "typecheck": "tsc --noEmit",
+    "lint": "tsc --noEmit",
+    "build": "tsc --noEmit"
+  },
+  "exports": {
+    "./_generated/api": "./convex/_generated/api.ts",
+    "./_generated/server": "./convex/_generated/server.ts",
+    "./_generated/dataModel": "./convex/_generated/dataModel.ts"
+  },
+  "dependencies": {
+    "convex": "^1.42.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.12.2",
+    "typescript": "^5.9.3"
+  }
+}

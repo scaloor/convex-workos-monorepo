@@ -1,0 +1,12 @@
+node_modules
+.bun
+.turbo
+.DS_Store
+dist
+.output
+build
+.expo
+.env
+.env.*
+!.env.example
+apps/mobile/.expo

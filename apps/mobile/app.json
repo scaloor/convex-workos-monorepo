@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "convex-workos-mobile",
+    "slug": "convex-workos-mobile",
+    "scheme": "convex-workos",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "plugins": ["expo-router"]
+  }
+}
